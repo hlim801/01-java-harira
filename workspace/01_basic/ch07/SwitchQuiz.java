@@ -22,13 +22,11 @@ public class SwitchQuiz {
         // 그 밖의 경우 "알 수 없음" 출력
         String day = "SUN"; // SUN, MON, TUE, WED, THU, FRI, SAT
         switch (day){
-            case "MON", "TUE","WED","THU","FRI":
+            case "MON", "TUE","WED","THU","FRI" ->
                 System.out.println("평일");
-                break;
-            case "SUN","SAT":
+            case "SUN","SAT" ->
                 System.out.println("주말");
-                break;
-            default:
+            default ->
                 System.out.println("알 수 없음");
         }
 
